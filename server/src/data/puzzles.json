@@ -1,0 +1,62 @@
+{
+  "riddle": [
+    {"id": "riddle-1", "question": "I have keys but no locks, and space but no room. You can enter, but you can't go outside. What am I?", "answer": "keyboard", "hint": "You are probably using one right now.", "difficulty": "easy"},
+    {"id": "riddle-2", "question": "What has hands but cannot clap?", "answer": "clock|a clock|watch", "hint": "It tells you something every minute.", "difficulty": "easy"},
+    {"id": "riddle-3", "question": "The more of me you take, the more you leave behind. What am I?", "answer": "footsteps|footstep|steps|step", "hint": "Think about walking on a beach.", "difficulty": "medium"},
+    {"id": "riddle-4", "question": "What gets wetter the more it dries?", "answer": "towel|a towel", "hint": "Found next to a shower.", "difficulty": "easy"},
+    {"id": "riddle-5", "question": "I speak without a mouth and hear without ears. I have no body, but I come alive with wind. What am I?", "answer": "echo|an echo", "hint": "Shout in a canyon and it answers.", "difficulty": "medium"},
+    {"id": "riddle-6", "question": "What has a heart that doesn't beat?", "answer": "artichoke|an artichoke", "hint": "It is a vegetable.", "difficulty": "hard"},
+    {"id": "riddle-7", "question": "What can travel all around the world while staying in a corner?", "answer": "stamp|a stamp|postage stamp", "hint": "It goes on an envelope.", "difficulty": "medium"},
+    {"id": "riddle-8", "question": "What has many teeth but cannot bite?", "answer": "comb|a comb", "hint": "You use it on your hair.", "difficulty": "easy"},
+    {"id": "riddle-9", "question": "What comes once in a minute, twice in a moment, but never in a thousand years?", "answer": "m|the letter m|letter m", "display": "The letter M", "hint": "Look at the spelling of the words, not their meaning.", "difficulty": "hard"},
+    {"id": "riddle-10", "question": "I am tall when I am young and short when I am old. What am I?", "answer": "candle|a candle", "hint": "I give light and I melt.", "difficulty": "easy"}
+  ],
+  "wordguess": [
+    {"id": "wordguess-1", "question": "Guess the 5-letter word in 6 tries.", "answer": "PLANT", "hint": "A living thing that grows in soil and needs sunlight and water.", "difficulty": "easy"},
+    {"id": "wordguess-2", "question": "Guess the 5-letter word in 6 tries.", "answer": "BRAVE", "hint": "Someone who faces danger without any fear is this.", "difficulty": "easy"},
+    {"id": "wordguess-3", "question": "Guess the 5-letter word in 6 tries.", "answer": "SMILE", "hint": "A happy curve on your face that needs no words.", "difficulty": "easy"},
+    {"id": "wordguess-4", "question": "Guess the 5-letter word in 6 tries.", "answer": "GHOST", "hint": "A spooky spirit that is said to haunt old houses.", "difficulty": "medium"},
+    {"id": "wordguess-5", "question": "Guess the 5-letter word in 6 tries.", "answer": "TRAIN", "hint": "It runs on tracks and carries people between stations.", "difficulty": "easy"},
+    {"id": "wordguess-6", "question": "Guess the 5-letter word in 6 tries.", "answer": "LIGHT", "hint": "A lamp gives this off; it is the opposite of dark.", "difficulty": "medium"},
+    {"id": "wordguess-7", "question": "Guess the 5-letter word in 6 tries.", "answer": "MOUSE", "hint": "A tiny animal that squeaks, or the gadget you click on a computer.", "difficulty": "medium"},
+    {"id": "wordguess-8", "question": "Guess the 5-letter word in 6 tries.", "answer": "CHAIR", "hint": "You sit on it at a table or a desk.", "difficulty": "easy"},
+    {"id": "wordguess-9", "question": "Guess the 5-letter word in 6 tries.", "answer": "OCEAN", "hint": "A huge body of salty water, bigger than any sea.", "difficulty": "medium"},
+    {"id": "wordguess-10", "question": "Guess the 5-letter word in 6 tries.", "answer": "DANCE", "hint": "Moving your body to music, like at a wedding party.", "difficulty": "hard"}
+  ],
+  "sequence": [
+    {"id": "sequence-1", "question": "2, 4, 6, 8, ?", "answer": "10", "hint": "Add the same number each time.", "difficulty": "easy"},
+    {"id": "sequence-2", "question": "1, 2, 4, 8, 16, ?", "answer": "32", "hint": "Each number is double the last.", "difficulty": "easy"},
+    {"id": "sequence-3", "question": "1, 4, 9, 16, 25, ?", "answer": "36", "hint": "Square numbers.", "difficulty": "easy"},
+    {"id": "sequence-4", "question": "1, 1, 2, 3, 5, 8, ?", "answer": "13", "hint": "Add the previous two numbers.", "difficulty": "medium"},
+    {"id": "sequence-5", "question": "3, 6, 12, 24, ?", "answer": "48", "hint": "Multiply by 2.", "difficulty": "easy"},
+    {"id": "sequence-6", "question": "100, 90, 80, 70, ?", "answer": "60", "hint": "Count down in tens.", "difficulty": "easy"},
+    {"id": "sequence-7", "question": "2, 3, 5, 7, 11, ?", "answer": "13", "hint": "Only divisible by 1 and themselves.", "difficulty": "medium"},
+    {"id": "sequence-8", "question": "1, 3, 6, 10, 15, ?", "answer": "21", "hint": "The gap grows by 1 each step.", "difficulty": "medium"},
+    {"id": "sequence-9", "question": "5, 10, 20, 40, ?", "answer": "80", "hint": "Doubling again.", "difficulty": "easy"},
+    {"id": "sequence-10", "question": "1, 8, 27, 64, ?", "answer": "125", "hint": "Cube numbers.", "difficulty": "hard"}
+  ],
+  "emoji": [
+    {"id": "emoji-1", "question": "🤖💞🔌", "answer": "enthiran|endhiran", "hint": "A scientist builds a robot named Chitti, and it falls in love.", "difficulty": "easy", "actor": "Rajinikanth", "actress": "Aishwarya Rai", "director": "Shankar"},
+    {"id": "emoji-2", "question": "🔫🪖🌆", "answer": "thuppakki|thuppaki|thupaki", "hint": "An army officer hunts down a sleeper-cell network in Mumbai.", "difficulty": "easy", "actor": "Vijay", "actress": "Kajal Aggarwal", "director": "A. R. Murugadoss"},
+    {"id": "emoji-3", "question": "🧠💔📝", "answer": "ghajini|gajini", "hint": "A man with short-term memory loss tattoos notes on his body to take revenge.", "difficulty": "easy", "actor": "Suriya", "actress": "Asin", "director": "A. R. Murugadoss"},
+    {"id": "emoji-4", "question": "🎭😡⚖️", "answer": "anniyan|aniyan", "hint": "A lawyer with multiple personalities punishes people who break the rules.", "difficulty": "medium", "actor": "Vikram", "actress": "Sadha", "director": "Shankar"},
+    {"id": "emoji-5", "question": "🌹🇮🇳🧕", "answer": "roja", "hint": "A young wife fights to free her husband, who was kidnapped by militants in Kashmir.", "difficulty": "medium", "actor": "Arvind Swamy", "actress": "Madhoo", "director": "Mani Ratnam"},
+    {"id": "emoji-6", "question": "9️⃣6️⃣🏫💕", "answer": "96|ninety six|ninetysix", "hint": "Old school friends reunite after 22 years and relive their first love.", "difficulty": "medium", "actor": "Vijay Sethupathi", "actress": "Trisha", "director": "C. Prem Kumar"},
+    {"id": "emoji-7", "question": "🦁👮💪", "answer": "singam|singham", "hint": "A fearless police officer from a small town takes on a powerful gangster.", "difficulty": "easy", "actor": "Suriya", "actress": "Anushka Shetty", "director": "Hari"},
+    {"id": "emoji-8", "question": "🔒👮‍♂️🕶️", "answer": "jailer", "hint": "A retired jailer takes on a smuggling gang to protect his family.", "difficulty": "medium", "actor": "Rajinikanth", "actress": "Ramya Krishnan", "director": "Nelson Dilipkumar"},
+    {"id": "emoji-9", "question": "✈️🛫👨‍✈️", "answer": "soorarai pottru|soorarai potru|sooraraipottru|sooraraipotru", "hint": "A man dreams of making air travel affordable for ordinary people.", "difficulty": "hard", "actor": "Suriya", "actress": "Aparna Balamurali", "director": "Sudha Kongara"},
+    {"id": "emoji-10", "question": "🌍🕵️‍♂️💃", "answer": "vishwaroopam|viswaroopam|vishwaroop", "hint": "A classical dance teacher turns out to be an undercover agent.", "difficulty": "hard", "actor": "Kamal Haasan", "actress": "Pooja Kumar", "director": "Kamal Haasan"}
+  ],
+  "scramble": [
+    {"id": "scramble-1", "question": "NPELTA", "answer": "planet", "hint": "Earth is one.", "difficulty": "easy"},
+    {"id": "scramble-2", "question": "RTIGAU", "answer": "guitar", "hint": "A stringed instrument.", "difficulty": "easy"},
+    {"id": "scramble-3", "question": "TECKOR", "answer": "rocket", "hint": "It goes to space.", "difficulty": "easy"},
+    {"id": "scramble-4", "question": "DNAGER", "answer": "garden", "hint": "Where flowers and vegetables grow.", "difficulty": "easy"},
+    {"id": "scramble-5", "question": "DOWNIW", "answer": "window", "hint": "Glass in a wall.", "difficulty": "medium"},
+    {"id": "scramble-6", "question": "KYNOEM", "answer": "monkey", "hint": "Loves bananas.", "difficulty": "medium"},
+    {"id": "scramble-7", "question": "GBRDIE", "answer": "bridge", "hint": "Crosses a river.", "difficulty": "medium"},
+    {"id": "scramble-8", "question": "LACSET", "answer": "castle", "hint": "Home of knights and kings.", "difficulty": "medium"},
+    {"id": "scramble-9", "question": "WOFLER", "answer": "flower", "hint": "A rose is one.", "difficulty": "easy"},
+    {"id": "scramble-10", "question": "VERSIL", "answer": "silver", "hint": "A shiny metal, second place medal.", "difficulty": "hard"}
+  ]
+}
