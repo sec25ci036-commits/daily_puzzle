@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { @apply bg-paper text-ink font-sans; }
+  body { @apply min-h-screen antialiased; }
+  :focus-visible { outline: 3px solid #4D96FF; outline-offset: 3px; }
+}
+
+@layer components {
+  .nb-card { @apply border-3 border-ink bg-white shadow-hard p-4 sm:p-6; }
+
+  /* Chunky button: lifts on hover, presses flat on click */
+  .nb-btn {
+    @apply inline-flex items-center justify-center gap-2 border-3 border-ink bg-sun px-4 py-2 font-bold shadow-hard select-none;
+    transition: transform 80ms ease, box-shadow 80ms ease;
+  }
+  .nb-btn:hover:not(:disabled) { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 #000; }
+  .nb-btn:active:not(:disabled) { transform: translate(4px, 4px); box-shadow: 0 0 0 #000; }
+  .nb-btn:disabled { @apply opacity-50 cursor-not-allowed; }
+  .nb-btn-sm { @apply px-3 py-1 text-sm shadow-hard-sm; }
+
+  .nb-input {
+    @apply w-full border-3 border-ink bg-white px-3 py-3 text-lg font-medium shadow-hard-sm placeholder:text-black/40;
+  }
+  .nb-tab { @apply border-3 border-ink px-3 py-2 font-bold bg-white; }
+  .nb-tab[aria-selected='true'] { @apply shadow-hard; transform: translate(-2px, -2px); }
+}
+
+/* Wordle tile flip: colour swaps while the tile is edge-on (50%) */
+@keyframes flip {
+  0%   { transform: rotateX(0);     background-color: #fff; }
+  49%  { transform: rotateX(90deg); background-color: #fff; }
+  50%  { transform: rotateX(90deg); background-color: var(--flip-to); }
+  100% { transform: rotateX(0);     background-color: var(--flip-to); }
+}
+.tile-flip { animation: flip 600ms ease-in-out both; animation-delay: calc(var(--i) * 280ms); }
+
+@keyframes pop { 0% { transform: scale(1); } 50% { transform: scale(1.12); } 100% { transform: scale(1); } }
+.tile-pop { animation: pop 120ms ease-out; }
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-6px); }
+  40%, 80% { transform: translateX(6px); }
+}
+.shake { animation: shake 360ms ease-in-out; }
+
+@keyframes flicker {
+  0%, 100% { transform: scale(1) rotate(-3deg); }
+  50% { transform: scale(1.12) rotate(3deg); }
+}
+.flame { display: inline-block; animation: flicker 1.4s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .tile-flip { animation: none; background-color: var(--flip-to); }
+  .tile-pop, .shake, .flame { animation: none; }
+  .nb-btn { transition: none; }
+}
